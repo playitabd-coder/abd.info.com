@@ -1,0 +1,74 @@
+body {
+    font-family: 'Montserrat', sans-serif; /* Clean, modern font for premium feel */
+    background: #000000; /* Pure black background for a sleek theme */
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    color: #ffffff; /* White text for high contrast */
+}
+
+.profile-container {
+    background: linear-gradient(145deg, #1a1a1a, #000000); /* Subtle dark gradient for depth */
+    border: 1px solid #333333; /* Thin, elegant border */
+    border-radius: 20px;
+    box-shadow: 
+        inset 0 1px 0 rgba(255, 255, 255, 0.1), /* Subtle inner highlight for premium gloss */
+        0 10px 30px rgba(0, 0, 0, 0.5); /* Soft outer shadow for elevation */
+    padding: 40px;
+    max-width: 450px;
+    width: 100%;
+    text-align: center;
+    backdrop-filter: blur(10px); /* Slight blur for a glass-like premium effect */
+}
+
+.profile-image {
+    width: 120px; /* Set a fixed width for the image */
+    height: 120px; /* Set a fixed height to match width for circle */
+    border-radius: 50%; /* Makes the image circular */
+    object-fit: cover; /* Ensures the image fills the circle without distortion */
+    border: 3px solid #c9b037; /* Gold border for premium look */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.7); /* Subtle shadow for depth */
+    margin-bottom: 20px; /* Space between image and heading */
+}
+
+h1 {
+    font-family: 'Playfair Display', serif; /* Elegant serif font for the name */
+    color: #ffffff;
+    text-shadow: 0 2px 4px rgba(0, 0, 0, 0.7); /* Subtle shadow for depth */
+    margin-bottom: 30px;
+    font-size: 2.5em;
+    letter-spacing: 1px;
+    font-weight: 700;
+}
+
+.links-section, .info-section {
+    margin-bottom: 25px;
+}
+
+.links-section p, .info-section p {
+    margin: 15px 0;
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+.links-section a {
+    color: #c9b037; /* Gold accent for links, premium feel */
+    text-decoration: none;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    border-bottom: 1px solid transparent; /* Subtle underline on hover */
+}
+
+.links-section a:hover {
+    color: #f4e87c; /* Lighter gold on hover */
+    border-bottom: 1px solid #f4e87c; /* Underline effect */
+    transform: translateY(-2px); /* Slight lift for premium interaction */
+}
+
+strong {
+    color: #c9b037; /* Gold for labels */
+    font-weight: 600;
+}
